@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horários dos Cultos - IASD.VC</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <style>
+        .cultos-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            width: 100%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .bloco-culto {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+            border-top: 4px solid var(--primary);
+            transition: transform 0.3s ease;
+        }
+
+        .bloco-culto:hover {
+            transform: translateY(-5px);
+        }
+
+        .bloco-culto h2 {
+            font-size: 1.1rem;
+            color: #64748b;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .bloco-culto p {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .bloco-sabado {
+            border-top-color: var(--accent);
+        }
+
+        /* Seção do Mapa */
+        .mapa-secao {
+            margin-top: 40px;
+            width: 100%;
+            max-width: 900px;
+        }
+
+        .mapa-frame {
+            width: 100%;
+            height: 300px;
+            border-radius: 20px;
+            border: none;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .endereco-texto {
+            margin-bottom: 20px;
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo"><h3>IASD.VC</h3></div>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero" style="max-width: 950px;">
+            <h1>Horários dos Cultos</h1>
+            <p>Rua Gaspar da Silva, 224 - Vicente de Carvalho, Guarujá/SP</p>
+
+            <div class="cultos-container">
+                <div class="bloco-culto bloco-sabado">
+                    <h2>Sábado</h2>
+                    <p>08:45</p>
+                </div>
+
+                <div class="bloco-culto">
+                    <h2>Domingo</h2>
+                    <p>19:30</p>
+                </div>
+
+                <div class="bloco-culto">
+                    <h2>Quarta-feira</h2>
+                    <p>19:30</p>
+                </div>
+            </div>
+
+            <div class="mapa-secao">
+                <p class="endereco-texto"> Venha nos visitar!</p>
+                
+                <iframe 
+                    class="mapa-frame"
+                    src="
